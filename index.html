@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive CSS & JS Experience</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Bringing Web Pages to Life with CSS & JavaScript</h1>
+    </header>
+
+    <!-- Part 1: CSS3 Transitions and Animations -->
+    <section id="part1">
+        <h2>Part 1: CSS3 Transitions and Animations</h2>
+        <p>Hover over the button and box to see transitions. The spinning element animates continuously.</p>
+        <button class="hover-button">Hover Me!</button>
+        <div class="slide-box">Slide on Hover</div>
+        <div class="spin-element">Spinning Animation</div>
+    </section>
+
+    <!-- Part 2: JavaScript Functions -->
+    <section id="part2">
+        <h2>Part 2: JavaScript Functions — Scope, Parameters & Return Values</h2>
+        <p>Click the buttons to trigger functions that demonstrate scope, parameters, and return values.</p>
+        <button onclick="calculateArea(5, 10)">Calculate Area (5x10)</button>
+        <p id="area-result"></p>
+        <button onclick="toggleVisibility('part1')">Toggle Part 1 Visibility</button>
+        <button onclick="animateElement('slide-box')">Animate Slide Box</button>
+    </section>
+
+    <!-- Part 3: Combining CSS Animations with JavaScript -->
+    <section id="part3">
+        <h2>Part 3: Combining CSS Animations with JavaScript</h2>
+        <p>Click the buttons to trigger combined animations.</p>
+        <button onclick="triggerBoxAnimation()">Animate Box</button>
+        <div class="animated-box"></div>
+        <button onclick="flipCard()">Flip Card</button>
+        <div class="card-container">
+            <div class="card">
+                <div class="card-front">Front</div>
+                <div class="card-back">Back</div>
+            </div>
+        </div>
+        <button onclick="showPopup()">Show Popup</button>
+        <div class="popup" id="popup">
+            <div class="popup-content">
+                <span class="close" onclick="closePopup()">&times;</span>
+                <p>This is a popup with slide-in animation!</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
